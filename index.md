@@ -52,6 +52,11 @@ Take a look at <a href="{{ "/projects/" | relative_url }}">my projects</a> and <
        class="project-image">
 </a>  
 
+**Ethics**  
+
+<a href="/fa25-portfolio-ryanbrynjo/projects/ethics">
+</a>  
+
 
 
 
