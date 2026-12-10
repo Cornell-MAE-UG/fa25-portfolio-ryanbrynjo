@@ -1,3 +1,11 @@
+---
+layout: project
+title: "Engineering Ethics Reflection: The Boeing 737 MAX"
+description: Reflection on the 737 MAX crashes and an engineer's duty to protect the public
+technologies: [Engineering Ethics, Case Study Analysis, Technical Writing]
+image: /assets/images/ethics.png
+---
+
 # Engineering Ethics Reflection: The Boeing 737 MAX
 
 **Ryan Brynjolfson**
