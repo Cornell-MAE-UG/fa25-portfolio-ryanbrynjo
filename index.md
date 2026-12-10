@@ -55,6 +55,9 @@ Take a look at <a href="{{ "/projects/" | relative_url }}">my projects</a> and <
 **Ethics**  
 
 <a href="/fa25-portfolio-ryanbrynjo/projects/ethics">
+  <img src="/fa25-portfolio-ryanbrynjo/assets/images/ethics.png"
+       alt="Robot Comp"
+       class="project-image">
 </a>  
 
 
