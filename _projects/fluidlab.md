@@ -11,7 +11,7 @@ image: /assets/images/bladey.png
 **MAE 4272 Fluids & Heat Transfer Lab · Cornell University · Fall 2026**
 Team: Ryan Brynjolfson, Nathan Li, Zawad Dewan, Luis Esquivel
 
-![Photo of Blade ]({{ "/assets/images/bladey.png" | relative_url }}){: .inline-image }
+![Photo of Blade ]({{ "/assets/images/blade2.png" | relative_url }}){: .inline-image }
 
 ## Project Overview
 Our team designed, 3D-printed and wind-tunnel tested the blades for a three-blade wind turbine rotor. The goal was to get as much power as possible at a fixed rotation rate, for wind modeled by a Weibull distribution (k = 5, c = 5 m/s). The blades had to fit in 6 in of length and 2 in of axial clearance, and stay under a 0.035 N·m brake torque limit and a 3,500 rpm safety limit. The torque limit set our design point: 5 m/s at a tip-speed ratio of 4.75 (1,276 rpm).
